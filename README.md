@@ -130,7 +130,6 @@ plan_execute/
 ├── hitl.py
 ├── main.py
 ├── requirements.txt
-├── pytest.ini
 ├── .env.example
 ├── .gitignore
 ├── README.md
